@@ -25,7 +25,7 @@
 
 ### Python es open source, cualquiera puede contribuir a su desarrollo y divulgación. Además, no es necesario pagar ninguna licencia para distribuir software desarrollado con esté lenguaje. Hasta su intérprete se distribuye de forma gratuita para diferentes plataformas.
 ***
-# Pasos a Seguir:
+# _**2. PASOS A SEGUIR**_
 ## Paso 1: hay que Descargar el Modulo "PIP3" si Python es de la Version 3 en adelante o Comando "PIP" si la Version es abajo de la 3. El comando se ingresa en el Modulo del Sistema de Windows "pip install matplotlib"
 ![Instalar PIP3](https://github.com/Jtaramon/f-algoritmos-tf-17/blob/master/Captura.PNG)
 ***
@@ -73,3 +73,8 @@
 ## Paso 13: Creamos un diagrama de puntos, en P creamos la figura con sus rangos de X y Y el tamaño de la cabecera, Titulo
 ## p.circle agregamos sus datos correspondientes, color, Tamaño
 ![](https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-006/blob/master/Proyecto/Recursos/rec9.PNG)
+
+# _**3. BIBLIOGRAFIA**_
+### [Pandas](https://pandas.pydata.org/) 
+### [Bokeh](https://bokeh.pydata.org/en/latest/docs/user_guide/quickstart.html#userguide-quickstart)
+### [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Notebook%20Basics.html)
